@@ -31,8 +31,11 @@ public class main {
                     Rectangulo r1 = new Rectangulo(base, altura);
                     r1.mostrarArea();
                     break;
+            default:
+                System.out.println("No se ha elegido ninguna opción, vuelva a intentarlo");
         }
 
+        //Ejercicio 3
        // Figura f1 = new Figura();
        // f1.mostrarArea();
 
